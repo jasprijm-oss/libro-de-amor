@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📖 Nuestro Libro de Amor ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="libro">
+
+        <div class="pagina" id="pagina">
+
+            <!-- Imagen -->
+            <img id="foto" class="foto-portada" src="" alt="Imagen del recuerdo">
+
+            <!-- Título -->
+            <h2 id="titulo"></h2>
+
+            <!-- Texto -->
+            <p id="frase"></p>
+
+            <!-- Botones -->
+            <div class="botones">
+
+                <button onclick="anterior()">
+                    ⬅ Anterior
+                </button>
+
+                <button onclick="siguiente()">
+                    Siguiente ➡
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+<audio id="musica" loop>
+    <source src="musica/romantica.mp3" type="audio/mpeg">
+</audio>
+
+<button id="botonMusica" onclick="controlMusica()">
+    🎵 Reproducir música
+</button>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
